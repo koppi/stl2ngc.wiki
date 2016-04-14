@@ -1,4 +1,4 @@
-### Example 1 - convert a tactile map stl to gcode
+### Demo 1 – Convert a tactile map stl to gcode
 
 Goto http://touch-mapper.org/ . Click "Create tactile map" and download the stl file:
 
