@@ -13,6 +13,6 @@ Preview the G-Code file ```touchmappper.ngc``` with [CAMotics](http://camotics.o
 
 ![CAMotics](wiki/camotics.png)
 
-Run ```touchmappper.ngc``` on your CNC and color add some colors:
+Run ```touchmappper.ngc``` on your CNC and add some colors:
 
 ![tactile map](wiki/touch-mapper.jpg)
