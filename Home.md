@@ -15,4 +15,4 @@ Preview ```touchmappper.ngc``` with CAMotics:
 
 Colored tactile map:
 
-![tactile map](wiki/touchmapper.jpg)
+![tactile map](wiki/touch-mapper.jpg)
