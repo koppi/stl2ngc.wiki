@@ -1,4 +1,4 @@
-### Example 1 - convert a tactile map
+### Demo 1 – Convert a tactile map
 
 Goto http://touch-mapper.org/ . Click "Create tactile map" and download the STL file:
 
