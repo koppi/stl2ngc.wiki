@@ -1,4 +1,4 @@
-### Example 1 - tactile map
+### Example 1 - convert a tactile map stl to gcode
 
 Goto http://touch-mapper.org/ . Click "Create tactile map" and download the stl file:
 
@@ -9,6 +9,6 @@ Next, run stl2ngc:
 cat touchmapper.stl | stl2ngc > touchmappper.ngc
 ```
 
-Preview with CAMotics:
+Preview ```touchmappper.ngc``` with CAMotics:
 
 ![CAMotics](wiki/camotics.png)
