@@ -12,3 +12,7 @@ cat touchmapper.stl | stl2ngc > touchmappper.ngc
 Preview ```touchmappper.ngc``` with CAMotics:
 
 ![CAMotics](wiki/camotics.png)
+
+Colored tactile map:
+
+![tactile map](wiki/touchmapper.jpg)
