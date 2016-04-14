@@ -2,7 +2,7 @@
 
 Goto http://touch-mapper.org/ and download the stl file:
 
-![touch mapper page](touchmapper.png)
+![touch mapper page](wiki/touch-mapper.png)
 
 Next, run stl2ngc:
 ```bash
