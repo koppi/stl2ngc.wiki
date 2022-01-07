@@ -9,7 +9,7 @@ Next, run stl2ngc:
 cat touchmapper.stl | stl2ngc > touchmappper.ngc
 ```
 
-Preview the G-Code file ```touchmappper.ngc``` with [CAMotics](http://camotics.org/):
+Preview the G-Code file ```touchmapper.ngc``` with [CAMotics](http://camotics.org/):
 
 ![CAMotics](wiki/camotics.png)
 
