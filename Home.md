@@ -17,6 +17,6 @@ See [Video](https://www.youtube.com/watch?v=ldCAnd6YzOU). Run ```touchmappper.ng
 
 ![tactile map](wiki/touch-mapper.jpg)
 
-**Update** June, 2016: You might also give a try to https://grid.space/ , a web browser based CAM software, which can convert STL files to G-Code for 3D printing, laser cutting and CNC milling.
+**Update** June, 2016: You might also give a try to https://grid.space/ , a web browser based CAM software, which can convert STL files to G-code for 3D printing, laser cutting and CNC milling.
 
 **Update** December, 2020: [Kiri:Moto](https://grid.space/kiri/) has a fully featured CAM mode which includes the ability to animate milling operations.
